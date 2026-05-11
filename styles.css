@@ -1,0 +1,132 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-alt: #1d2942;
+  --text: #1f2937;
+  --text-muted: #5b6b7b;
+  --primary: #2563eb;
+  --primary-soft: #dbeafe;
+  --shadow: 0 20px 45px rgba(23, 43, 77, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hero {
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  color: white;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.hero__content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin: 0;
+}
+
+.hero p {
+  margin: 24px auto 0;
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: white;
+  background-color: var(--primary);
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  background-color: #1d4ed8;
+}
+
+.button--alt {
+  background-color: white;
+  color: var(--surface-alt);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.section {
+  padding: 60px 24px;
+}
+
+.section--light {
+  background: var(--surface);
+}
+
+.section--dark {
+  background: var(--surface-alt);
+  color: white;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+}
+
+.section p {
+  max-width: 760px;
+  margin: 24px 0 0;
+  color: inherit;
+}
+
+.cards {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 32px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.section--dark .card {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-muted);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 100px 24px;
+  }
+}
